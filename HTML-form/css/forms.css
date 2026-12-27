@@ -1,0 +1,100 @@
+html {
+  box-sizing: border-box;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+* {
+	font-family: Arial, Helvetica, sans-serif;
+
+}
+body {
+	margin: 0;
+	padding: 0;
+	background-image: url(../img/galaxy.jfif);
+}
+p {
+	margin: 0;
+	padding: 0;
+}
+.wrapper {
+	width: 80%;
+	margin: 0 auto;
+	padding: 2rem;
+	display: flex;
+	flex-flow: row nowrap;
+	background-color: #DEFF87;
+}
+h1 {
+	text-align: center;
+	background-color: #F2A2CE;
+	color: black;
+	border-radius: 5px;
+	border: 1px solid orange;
+}
+
+legend {
+	font-size: 1.3rem;
+	font-weight: bold;
+	border-radius: 5px;
+	display: block;
+}
+label {
+	display: block;
+	margin: 0.5rem 0;
+}
+input:not([type="radio"]):not([type="checkbox"]) {
+	display: block;
+	font-size: 1rem;
+	width: 10rem;
+	border-radius: 5px;
+	margin-bottom: 1rem ;
+}
+textarea {
+	height: 10rem;
+	padding: 1rem;
+	border-radius: 5px;
+}
+[for="abtype"], [for="comments"] {
+	margin-top: 1rem;
+}
+select, option {
+	font-size: 1rem;
+}
+fieldset {
+	margin: 1rem 0;
+	border-radius: 5px;
+}
+button {
+	color: black;
+	padding: 0.3rem;
+	margin: 1rem 0;
+	background-color: #6A44F2;
+	font-size: 1rem;
+	border-radius: 5px;
+}
+button:hover {
+	background-color: red;
+}
+button:active {
+	background-color: #6A44F2;
+}
+section {
+	flex-basis: 57%;
+	margin-right: 10%;
+}
+aside {
+	flex-basis: 33%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
